@@ -1,4 +1,4 @@
-2125 .False. # Number of lines, conductive flag
+2126 .False. # Number of lines, conductive flag
 # 5 line header for n-k original data
 # Rutile TiO2 - Ribarsky (1985), Zeidler et al. (2011) - (Crystalline)
 # Taken from: http://www.astro.uni-jena.de/Laboratory/OCDB/tioxides.html
